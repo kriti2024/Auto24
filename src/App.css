@@ -1,0 +1,23 @@
+
+@import "tailwindcss";
+@font-face {
+  font-family: "Sofia Pro";
+  src: url("src/assets/fonts/sofia-pro/Sofia-Pro-Regular-Az.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Sofia Pro";
+  src: url("src/assets/fonts/sofia-pro/Sofia-Pro-Bold-Az.woff") format("woff");
+  font-weight: 700;
+  font-style: normal;
+}
+
+
+@theme {
+    --color-gray: #E0E0E0;
+}
+@fontFamily {
+    sofia: ['"Sofia Pro"', 'sans-serif']
+}

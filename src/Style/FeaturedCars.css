@@ -1,0 +1,51 @@
+.featured-cars-container {
+  padding: 24px;
+}
+
+.featured-cars-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 16px;
+}
+
+.featured-cars-list {
+  display: flex;
+  gap: 16px;
+}
+
+.car-card {
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 16px;
+  background: #fff;
+}
+
+.car-image {
+  width: 336px;
+  height: 199px;
+  border-radius: 5cap;
+  margin-bottom: 8px;
+  object-fit: contain;
+}
+
+.car-title {
+  font-size: 1.1rem;
+  margin: 8px 0;
+}
+
+.car-details {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 8px;
+}
+
+.car-price {
+  font-weight: bold;
+  margin-bottom: 4px;
+  display: block;
+}
+
+.car-monthly {
+  color: #0057ff;
+  font-size: 14px;
+}

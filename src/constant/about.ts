@@ -1,0 +1,4 @@
+export const aboutContent = {
+    title: "AUTO24.co.za, the new South African used car marketplace",
+    text:"Welcome to Auto24.co.za, your trusted online marketplace for buying and selling cars in South Africa. Our platform offers an extensive range of vehicles from popular brands like Toyota, Volkswagen, Suzuki, Mazda, Hyundai, Changan, Chery, Mercedes-Benz, Peugeot, Jeep, Kia, BMW or any other, catering to all preferences and budgets. With user-friendly navigation and advanced search filters, finding your perfect car is effortless. We prioritize trust and transparency, providing detailed vehicle information, high-quality images, and comprehensive guides on financing and insurance. Plus, stay informed with our latest automotive news and expert reviews. Whether you're in Johannesburg, Pretoria, Durban, Cape Town, or anywhere in South Africa, Auto24.co.za is your ideal destination for all automotive needs."
+};
