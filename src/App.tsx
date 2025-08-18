@@ -4,6 +4,8 @@ import Footer from "./components/Footer";
 import About from "./components/About";
 import Featured from "./components/Featured";
 import "./App.css"
+import Download from "./components/Download";
+import InfoBanner from "./components/InfoBanner";
 
 function App() {
   return(
@@ -12,6 +14,8 @@ function App() {
       <Hero/>
       <Featured/>
       <About/>
+      <InfoBanner/>
+      <Download/>
       <Footer/>
 
     </>

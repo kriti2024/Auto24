@@ -1,23 +1,25 @@
-
 @import "tailwindcss";
 @font-face {
   font-family: "Sofia Pro";
-  src: url("src/assets/fonts/sofia-pro/Sofia-Pro-Regular-Az.woff") format("woff");
+  src: url("/src/assets/fonts/Sofia-Pro-Regular-Az.woff") format("woff2");
   font-weight: 400;
-  font-style: normal;
 }
-
 @font-face {
   font-family: "Sofia Pro";
-  src: url("src/assets/fonts/sofia-pro/Sofia-Pro-Bold-Az.woff") format("woff");
+  src: url("/src/assets/fonts/Sofia-Pro-Bold-Az.woff") format("woff2");
   font-weight: 700;
-  font-style: normal;
 }
-
-
 @theme {
     --color-gray: #E0E0E0;
+    --color-orange-100: #FFB0401A;
+    --color-orange-600: #FFB04099;
+    --color-green: #009E6066;
+    --color-blue: #175ADC;
+    --font-darker: "Darker Grotesque", sans-serif;
+    --font-sofia: "Sofia Pro";
+  }
+
+body{
+    font-family: "Sofia Pro";
 }
-@fontFamily {
-    sofia: ['"Sofia Pro"', 'sans-serif']
-}
+
